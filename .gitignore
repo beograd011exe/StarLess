@@ -1,0 +1,29 @@
+# Samples and working binaries are NOT redistributed (proprietary + DRM).
+# Keep them local only.
+samples/
+work/
+*.exe
+*.dll
+*.dm
+*.gsm
+*.sys
+*.bin
+*.dmp
+*.dump
+*_dump*
+*.mem
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Scratch + noise (not part of the toolkit)
+scripts/
+logs/
+
+# Editor
+.idea/
+.vscode/
+*.swp
